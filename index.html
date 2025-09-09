@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Selamat Ulang Tahun, Bila!</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <meta name="description" content="Ucapin Bila yang ke-18 dengan kartu digital interaktif—balon yang bisa dipop, konfeti, dan vibes 100%." />
+  <meta property="og:title" content="Selamat Ulang Tahun, Bila!" />
+  <meta property="og:description" content="Bikin Bila senyum di hari ke-18: balon, konfeti, musik, dan kejutan interaktif." />
+  <meta property="og:image" content="assets/social.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 id="greeting">Selamat Ulang Tahun ke-18, Bila!</h1>
+    <p class="message">Tiup lilin, pop balonnya, biar semua doa meledak jadi konfeti. ✨</p>
+
+    <div class="controls">
+      <button id="playBtn">Putar Musik 🎶</button>
+      <button id="surpriseBtn">Surprise! 🎉</button>
+    </div>
+
+    <div class="balloons" id="balloon-container"></div>
+  </div>
+
+  <canvas id="confetti"></canvas>
+
+  <audio id="music" src="music.mp3" preload="none"></audio>
+  <audio id="popSound" src="pop.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
